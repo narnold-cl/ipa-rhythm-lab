@@ -1,0 +1,158 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #f4f5f7;
+  color: #1c2733;
+}
+
+header {
+  background: #24344d;
+  color: #fff;
+  padding: 12px 20px;
+}
+
+header h1 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+#status {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #d8dde3;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+.panel h3 {
+  font-size: 13px;
+  margin: 12px 0 4px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+textarea,
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 6px;
+  border: 1px solid #c3ccd6;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+textarea {
+  font-family: ui-monospace, monospace;
+}
+
+.hint {
+  color: #5c6b7a;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  align-items: end;
+}
+
+.checkbox {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.button-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 7px 12px;
+  border: 1px solid #24344d;
+  background: #fff;
+  color: #24344d;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #24344d;
+  color: #fff;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+canvas {
+  width: 100%;
+  background: #fbfcfd;
+  border: 1px solid #e2e7ec;
+}
+
+.warnings {
+  color: #8a4b00;
+  font-size: 12px;
+  margin-top: 8px;
+  white-space: pre-wrap;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e2e7ec;
+  padding: 4px;
+  text-align: left;
+}
+
+td input[type="number"] {
+  width: 64px;
+  padding: 2px;
+}
+
+.legend {
+  font-size: 12px;
+  color: #5c6b7a;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+audio {
+  width: 100%;
+}
