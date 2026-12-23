@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "created_with": {
+    "name": "ipa_rhythm_lab",
+    "version": "0.1.0"
+  },
+  "raw_input": {
+    "ipa_text": "",
+    "rhythm_text": "tempo: 100\nmeter: 4/4\nsequence:\n  - ipa: \"tʰa\"\n    beat: 0\n    duration_beats: 1\n    label: \"aspirated\"\n  - ipa: \"ta\"\n    beat: 1\n    duration_beats: 1\n    label: \"unaspirated\"\n  - ipa: \"ɾa\"\n    beat: 2\n    duration_beats: 1\n    label: \"tap\"\n  - ipa: \"ʔa\"\n    beat: 3\n    duration_beats: 1\n    label: \"glottalized\"\n"
+  },
+  "phrase": {
+    "raw_text": "tʰa ta ɾa ʔa",
+    "syllables": [
+      {
+        "raw": "tʰa",
+        "stress": 0,
+        "start": 0,
+        "end": 3,
+        "onset": [
+          {
+            "symbol": "t",
+            "diacritics": [
+              "ʰ"
+            ],
+            "raw": "tʰ",
+            "start": 0,
+            "end": 2,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ],
+        "nucleus": {
+          "symbol": "a",
+          "diacritics": [],
+          "raw": "a",
+          "start": 2,
+          "end": 3,
+          "supported": true,
+          "syllabic": false,
+          "affricate_group": null
+        },
+        "coda": [],
+        "phones": [
+          {
+            "symbol": "t",
+            "diacritics": [
+              "ʰ"
+            ],
+            "raw": "tʰ",
+            "start": 0,
+            "end": 2,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          },
+          {
+            "symbol": "a",
+            "diacritics": [],
+            "raw": "a",
+            "start": 2,
+            "end": 3,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ]
+      },
+      {
+        "raw": "ta",
+        "stress": 0,
+        "start": 4,
+        "end": 6,
+        "onset": [
+          {
+            "symbol": "t",
+            "diacritics": [],
+            "raw": "t",
+            "start": 4,
+            "end": 5,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ],
+        "nucleus": {
+          "symbol": "a",
+          "diacritics": [],
+          "raw": "a",
+          "start": 5,
+          "end": 6,
+          "supported": true,
+          "syllabic": false,
+          "affricate_group": null
+        },
+        "coda": [],
+        "phones": [
+          {
+            "symbol": "t",
+            "diacritics": [],
+            "raw": "t",
+            "start": 4,
+            "end": 5,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          },
+          {
+            "symbol": "a",
+            "diacritics": [],
+            "raw": "a",
+            "start": 5,
+            "end": 6,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ]
+      },
+      {
+        "raw": "ɾa",
+        "stress": 0,
+        "start": 7,
+        "end": 9,
+        "onset": [
+          {
+            "symbol": "ɾ",
+            "diacritics": [],
+            "raw": "ɾ",
+            "start": 7,
+            "end": 8,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ],
+        "nucleus": {
+          "symbol": "a",
+          "diacritics": [],
+          "raw": "a",
+          "start": 8,
+          "end": 9,
+          "supported": true,
+          "syllabic": false,
+          "affricate_group": null
+        },
+        "coda": [],
+        "phones": [
+          {
+            "symbol": "ɾ",
+            "diacritics": [],
+            "raw": "ɾ",
+            "start": 7,
+            "end": 8,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          },
+          {
+            "symbol": "a",
+            "diacritics": [],
+            "raw": "a",
+            "start": 8,
+            "end": 9,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ]
+      },
+      {
+        "raw": "ʔa",
+        "stress": 0,
+        "start": 10,
+        "end": 12,
+        "onset": [
+          {
+            "symbol": "ʔ",
+            "diacritics": [],
+            "raw": "ʔ",
+            "start": 10,
+            "end": 11,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ],
+        "nucleus": {
+          "symbol": "a",
+          "diacritics": [],
+          "raw": "a",
+          "start": 11,
+          "end": 12,
+          "supported": true,
+          "syllabic": false,
+          "affricate_group": null
+        },
+        "coda": [],
+        "phones": [
+          {
+            "symbol": "ʔ",
+            "diacritics": [],
+            "raw": "ʔ",
+            "start": 10,
+            "end": 11,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          },
+          {
+            "symbol": "a",
+            "diacritics": [],
+            "raw": "a",
+            "start": 11,
+            "end": 12,
+            "supported": true,
+            "syllabic": false,
+            "affricate_group": null
+          }
+        ]
+      }
+    ],
+    "warnings": []
+  },
+  "rhythm": {
+    "bpm": 100.0,
+    "meter": [
+      4,
+      4
+    ],
+    "swing": 50.0,
+    "events": [
+      {
+        "ipa": "tʰa",
+        "beat": 0.0,
+        "duration_beats": 1.0,
+        "onset_offset_seconds": 0.0,
+        "onset_offset_beats": 0.0,
+        "duration_multiplier": 1.0,
+        "intensity": 1.0,
+        "label": "aspirated",
+        "rest": false
+      },
+      {
+        "ipa": "ta",
+        "beat": 1.0,
+        "duration_beats": 1.0,
+        "onset_offset_seconds": 0.0,
+        "onset_offset_beats": 0.0,
+        "duration_multiplier": 1.0,
+        "intensity": 1.0,
+        "label": "unaspirated",
+        "rest": false
+      },
+      {
+        "ipa": "ɾa",
+        "beat": 2.0,
+        "duration_beats": 1.0,
+        "onset_offset_seconds": 0.0,
+        "onset_offset_beats": 0.0,
+        "duration_multiplier": 1.0,
+        "intensity": 1.0,
+        "label": "tap",
+        "rest": false
+      },
+      {
+        "ipa": "ʔa",
+        "beat": 3.0,
+        "duration_beats": 1.0,
+        "onset_offset_seconds": 0.0,
+        "onset_offset_beats": 0.0,
+        "duration_multiplier": 1.0,
+        "intensity": 1.0,
+        "label": "glottalized",
+        "rest": false
+      }
+    ],
+    "raw_text": "tempo: 100\nmeter: 4/4\nsequence:\n  - ipa: \"tʰa\"\n    beat: 0\n    duration_beats: 1\n    label: \"aspirated\"\n  - ipa: \"ta\"\n    beat: 1\n    duration_beats: 1\n    label: \"unaspirated\"\n  - ipa: \"ɾa\"\n    beat: 2\n    duration_beats: 1\n    label: \"tap\"\n  - ipa: \"ʔa\"\n    beat: 3\n    duration_beats: 1\n    label: \"glottalized\"\n"
+  },
+  "schedule": {
+    "sample_rate": 16000,
+    "bpm": 100.0,
+    "meter": [
+      4,
+      4
+    ],
+    "swing": 50.0,
+    "events": [
+      {
+        "index": 0,
+        "ipa": "tʰa",
+        "label": "aspirated",
+        "rest": false,
+        "beat": 0.0,
+        "onset_sample": 0,
+        "duration_samples": 9600,
+        "end_sample": 9600,
+        "intensity": 1.0,
+        "duration_multiplier": 1.0
+      },
+      {
+        "index": 1,
+        "ipa": "ta",
+        "label": "unaspirated",
+        "rest": false,
+        "beat": 1.0,
+        "onset_sample": 9600,
+        "duration_samples": 9600,
+        "end_sample": 19200,
+        "intensity": 1.0,
+        "duration_multiplier": 1.0
+      },
+      {
+        "index": 2,
+        "ipa": "ɾa",
+        "label": "tap",
+        "rest": false,
+        "beat": 2.0,
+        "onset_sample": 19200,
+        "duration_samples": 9600,
+        "end_sample": 28800,
+        "intensity": 1.0,
+        "duration_multiplier": 1.0
+      },
+      {
+        "index": 3,
+        "ipa": "ʔa",
+        "label": "glottalized",
+        "rest": false,
+        "beat": 3.0,
+        "onset_sample": 28800,
+        "duration_samples": 9600,
+        "end_sample": 38400,
+        "intensity": 1.0,
+        "duration_multiplier": 1.0
+      }
+    ],
+    "total_samples": 42400,
+    "beat_grid_samples": [
+      0,
+      9600,
+      19200,
+      28800,
+      38400
+    ],
+    "bar_grid_samples": [
+      0,
+      38400
+    ],
+    "seconds_per_beat": 0.6
+  },
+  "settings": {
+    "sample_rate": 16000,
+    "control_rate": 200,
+    "base_f0": 120.0,
+    "coarticulation": "connected",
+    "normalize": true,
+    "level_scale": 1.0,
+    "fallbacks": {},
+    "seed": 0
+  },
+  "backend": {
+    "id": "klatt_baseline",
+    "version": "1.0",
+    "type": "formant_source_filter_baseline",
+    "controls": [
+      "timing_and_rhythm",
+      "f0_and_contour",
+      "periodic_power",
+      "aperiodic_power",
+      "amplitude_envelope",
+      "formant_frequencies_and_bandwidths",
+      "aspiration_and_frication_noise",
+      "stop_closure_burst_and_release",
+      "stress_and_intensity",
+      "explicit_phone_fallbacks"
+    ],
+    "coarticulation_modes": [
+      "connected",
+      "syllable",
+      "none"
+    ],
+    "analysis": {
+      "method": "nsdf_harmonic_projection_lpc",
+      "version": "1.0",
+      "note": "Least-squares harmonic projection approximation, not WORLD/STRAIGHT decomposition"
+    },
+    "limitations": [
+      "Formant targets are general averages, not language-specific",
+      "Nasalization and breathy voice are rough approximations",
+      "No neural or pretrained model is used by this backend"
+    ]
+  },
+  "warnings": [],
+  "annotations": {
+    "original": {
+      "metadata": {
+        "sample_rate": 16000,
+        "frame_length": 400,
+        "hop": 160,
+        "n_frames": 264,
+        "provenance": {
+          "total_power": "measured",
+          "rms": "measured",
+          "periodic_power": "estimated",
+          "aperiodic_power": "estimated",
+          "f0": "estimated",
+          "voicing_prob": "estimated",
+          "formants_freq": "estimated",
+          "formants_bw": "estimated"
+        },
+        "method": "nsdf_harmonic_projection_lpc",
+        "method_version": "1.0",
+        "source": "synthesize:klatt_baseline:1.0",
+        "edits": [],
+        "energy_unit": "linear mean-square power",
+        "time_unit": "seconds (frame centre)"
+      },
+      "arrays": "annotations/original.npz"
+    }
+  },
+  "audio": {
+    "phrase": "audio/phrase.wav"
+  },
+  "edits": [],
+  "sample_rate": 16000
+}

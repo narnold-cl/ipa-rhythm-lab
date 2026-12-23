@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>IPA Rhythm Lab</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>IPA Rhythm Lab</h1>
+    <div id="status">loading backend status…</div>
+  </header>
+
+  <main>
+    <section class="panel" id="input-panel">
+      <h2>Input</h2>
+      <label>Compact IPA input <span class="hint">(used when rhythm text is empty; <code>-</code> is a rest)</span>
+        <textarea id="ipa-text" rows="2" placeholder="ˈtʰa  ɾa  ʔa"></textarea>
+      </label>
+      <label>Rhythm text <span class="hint">(structured or compact format; takes precedence when non-empty)</span>
+        <textarea id="rhythm-text" rows="10" placeholder="tempo: 100&#10;sequence:&#10;  - ipa: &quot;tʰa&quot;&#10;    beat: 0&#10;    duration_beats: 1"></textarea>
+      </label>
+      <button id="load-example" type="button">Load allophony example</button>
+      <div class="settings-grid">
+        <label>Sample rate
+          <select id="sample-rate">
+            <option value="16000" selected>16000</option>
+            <option value="22050">22050</option>
+            <option value="44100">44100</option>
+          </select>
+        </label>
+        <label>Base F0 (Hz)
+          <input id="base-f0" type="number" value="120" min="60" max="400" step="1">
+        </label>
+        <label>Coarticulation
+          <select id="coarticulation">
+            <option value="connected" selected>connected</option>
+            <option value="syllable">syllable</option>
+            <option value="none">none (concatenation)</option>
+          </select>
+        </label>
+        <label>Level scale
+          <input id="level-scale" type="range" min="0.05" max="1" step="0.05" value="0.3">
+          <span id="level-scale-value">0.30</span>
+        </label>
+        <label class="checkbox"><input id="normalize" type="checkbox"> Normalize output peak</label>
+      </div>
+      <div class="button-row">
+        <button id="generate" type="button" class="primary">Generate</button>
+        <button id="regenerate" type="button" disabled>Apply timing/settings changes</button>
+      </div>
+    </section>
+
+    <section class="panel" id="generation-panel">
+      <h2>Generation</h2>
+      <audio id="player" controls></audio>
+      <div class="settings-grid">
+        <label>Loop start (s) <input id="loop-start" type="number" value="0" step="0.05" min="0"></label>
+        <label>Loop end (s) <input id="loop-end" type="number" value="1" step="0.05" min="0"></label>
+        <label class="checkbox"><input id="loop-enabled" type="checkbox"> Loop region</label>
+        <a id="wav-link" href="#" download>Download WAV</a>
+      </div>
+      <div id="warnings" class="warnings"></div>
+    </section>
+
+    <section class="panel" id="analysis-panel">
+      <h2>Analysis</h2>
+      <div class="legend">
+        <span>Powers shown in dB (10·log10 of linear mean-square power).</span>
+        <span id="provenance-legend"></span>
+      </div>
+      <h3>Waveform</h3><canvas id="waveform" height="90"></canvas>
+      <h3>Spectrogram</h3><canvas id="spectrogram" height="140"></canvas>
+      <h3>F0 (Hz) and voicing probability</h3><canvas id="f0-track" height="110"></canvas>
+      <h3>Periodic / aperiodic / total power (dB)</h3><canvas id="power-tracks" height="140"></canvas>
+      <div id="frame-info" class="hint"></div>
+    </section>
+
+    <section class="panel" id="editing-panel">
+      <h2>Editing and re-synthesis</h2>
+      <p class="hint">Set gains per rhythmic event, then re-synthesize. Timing changes require
+        “Apply timing/settings changes”. Original annotations are preserved; edits are logged.</p>
+      <table id="events-table">
+        <thead>
+          <tr><th>Event</th><th>IPA</th><th>Label</th><th>Onset (s)</th><th>Duration (s)</th>
+              <th>Periodic gain</th><th>Aperiodic gain</th><th>F0 scale</th><th>Play</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="button-row">
+        <button id="resynthesize" type="button" class="primary" disabled>Re-synthesize with gains</button>
+        <button id="undo" type="button" disabled>Undo last edit set</button>
+      </div>
+      <div id="edit-log" class="hint"></div>
+    </section>
+
+    <section class="panel" id="project-panel">
+      <h2>Project</h2>
+      <div class="settings-grid">
+        <label>Save to directory <input id="save-directory" type="text" placeholder="/path/to/project"></label>
+        <button id="save-project" type="button" disabled>Save project</button>
+        <label>Load from directory <input id="load-directory" type="text" placeholder="/path/to/project"></label>
+        <button id="load-project" type="button">Load project</button>
+      </div>
+      <div class="button-row">
+        <a id="export-json" href="#">Export annotations JSON</a>
+        <a id="export-csv" href="#">Export annotations CSV</a>
+      </div>
+      <div id="project-message" class="hint"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+tempo: 100
+meter: 4/4
+sequence:
+  - ipa: "tʰa"
+    beat: 0
+    duration_beats: 1
+    label: "aspirated"
+  - ipa: "ta"
+    beat: 1
+    duration_beats: 1
+    label: "unaspirated"
+  - ipa: "ɾa"
+    beat: 2
+    duration_beats: 1
+    label: "tap"
+  - ipa: "ʔa"
+    beat: 3
+    duration_beats: 1
+    label: "glottalized"

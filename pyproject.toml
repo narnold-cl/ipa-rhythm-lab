@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipa-rhythm-lab"
+version = "0.1.0"
+description = "Local IPA rhythm-to-speech and phonetic exploration workbench"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+ipa-rhythm-lab = "ipa_rhythm_lab.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ipa_rhythm_lab = ["ui/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
